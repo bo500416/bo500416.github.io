@@ -10,18 +10,15 @@
     </image>
     <generator>Hugo -- gohugo.io</generator>
     <language>zh</language>
-    <lastBuildDate>Mon, 07 Dec 2026 10:29:21 +0800</lastBuildDate><atom:link href="https://gs.ye.gs/posts/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Mon, 07 Dec 2026 10:35:52 +0800</lastBuildDate><atom:link href="https://gs.ye.gs/posts/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>20261207</title>
+      <title>2026120701</title>
       <link>https://gs.ye.gs/posts/20261207/</link>
-      <pubDate>Mon, 07 Dec 2026 10:29:21 +0800</pubDate>
+      <pubDate>Mon, 07 Dec 2026 10:35:52 +0800</pubDate>
       
       <guid>https://gs.ye.gs/posts/20261207/</guid>
-      <description>终于用wordbuddy做出了实用的东西。
-一直实用的是win7，但是现在edge不支持在线翻译了。
-昨天就忽然想到可以不可以让workbuddy做一个翻译插件。
-任务交给他，还真给我做出来一个。
-就是翻译速度有点慢，将就用吧。</description>
+      <description>自动发布文章
+@echo off cd /d &amp;quot;%~dp0&amp;quot; if &amp;quot;%~1&amp;quot;==&amp;quot;&amp;quot; ( echo 请把要发布的 md 文件拖到本脚本图标上 pause exit /b ) git add &amp;quot;%~1&amp;quot; git commit -m &amp;quot;publish %~nx1&amp;quot; git push pause </description>
     </item>
     
     <item>
